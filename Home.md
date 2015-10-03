@@ -10,4 +10,5 @@
 - [heroku app](http://infinite-plateau-1767.herokuapp.com/)　　
 - [note](https://svgn.biz/project/6747)　　
 - [enpit 2015](https://github.com/aiit-enpit/2015s)　 
-とりあえず
+
+参考になるので載せときます: https://github.com/RyuPiT/SharePla/wiki
