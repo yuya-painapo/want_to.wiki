@@ -1,4 +1,3 @@
-Welcome to the want_to wiki!
 ### niconico highlight(仮)
 --
 見てる人がniconicoできるようなハイライト情報提供を目的としたサービス。  
