@@ -1,5 +1,5 @@
 # 開発前
-1. yuya-painapoのmasterブランチを取得する。
+1. yuya-painapo/want_toのmasterブランチを取得する。
 1. 開発用ブランチを切る。
 
 # 開発中
@@ -8,8 +8,8 @@
 
 # 開発後
 1. テストを流す(これがパスしないうちにyuya-painapoのmasterブランチをマージすると、大変めんどくさいことになると思います)。
-1. yuya-painapoのmasterブランチをマージする。
+1. yuya-painapo/want_toのmasterブランチをマージする。
 1. 必要に応じてコンフリクトを解消する。
 1. テストを流す(これがパスしなかったら、yuya-painapoのmasterにマージされてもパスしないと思います。)。
 1. 全てのテストがパスしたら開発用ブランチをプッシュする。
-1. yuya-painapoのmasterブランチに対してプルリクエストを送る。
+1. yuya-painapo/want_toのmasterブランチに対してプルリクエストを送る。
